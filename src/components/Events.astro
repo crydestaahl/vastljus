@@ -72,7 +72,7 @@ const title = data.home.title
               <Card
                 url={'/event/' + post.title?.replaceAll(' ', '-').toLowerCase()}
                 title={post.title}
-                footer={'Evenmanget startar: ' + formatTime(post.eventStartDate)}
+                footer={formatTime(post.eventStartDate)}
                 img={post.image.responsiveImage.src}
               >
                 {post.description}
